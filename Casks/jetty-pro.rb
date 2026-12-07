@@ -1,6 +1,6 @@
 cask "jetty-pro" do
-  version "1.0.5"
-  sha256 "fb75dc132b0d3260c5510e7d019f297c75a0a18de2a620f42e9f8110afb85c3c"
+  version "1.0.14"
+  sha256 "127436cdecc8376a364b8195b8571f8144494613386491834e522c16dc129e07"
 
   url "https://hypercritical.co/jetty-pro/downloads/Jetty%20Pro.zip"
   name "Jetty Pro"
